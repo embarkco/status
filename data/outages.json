@@ -411,5 +411,12 @@
     "start": "2026-12-03T18:08:48.469Z",
     "end": "2026-12-03T18:26:56.868Z",
     "why": "slow to answer"
+  },
+  {
+    "component": "sites",
+    "kind": "slow",
+    "start": "2026-12-03T21:49:56.099Z",
+    "end": null,
+    "why": "slow to answer"
   }
 ]
