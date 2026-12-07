@@ -1,42 +1,42 @@
 {
   "monitoringSince": "2026-10-08T16:06:17.911Z",
-  "checkedAt": "2026-12-06T23:50:23.453Z",
-  "writtenAt": "2026-12-06T23:50:23.453Z",
+  "checkedAt": "2026-12-07T00:54:56.562Z",
+  "writtenAt": "2026-12-07T00:54:56.562Z",
   "components": {
     "workspace": {
       "status": "up",
       "since": "2026-11-24T20:59:22.915Z",
-      "ms": 435,
+      "ms": 399,
       "monitoringSince": "2026-10-08T16:06:17.911Z"
     },
     "sites": {
       "status": "up",
       "since": "2026-12-06T22:53:50.404Z",
-      "ms": 2029,
+      "ms": 3971,
       "monitoringSince": "2026-10-08T16:06:17.911Z"
     },
     "account": {
       "status": "up",
       "since": "2026-11-17T21:11:43.114Z",
-      "ms": 2240,
+      "ms": 1406,
       "monitoringSince": "2026-10-08T16:06:17.911Z"
     },
     "widget": {
       "status": "up",
       "since": "2026-12-02T17:42:39.538Z",
-      "ms": 172,
+      "ms": 151,
       "monitoringSince": "2026-10-08T16:06:17.911Z"
     },
     "mcp": {
       "status": "up",
       "since": "2026-11-17T19:55:05.157Z",
-      "ms": 275,
+      "ms": 231,
       "monitoringSince": "2026-10-11T15:22:32.958Z"
     },
     "marketing": {
       "status": "up",
       "since": "2026-11-17T19:55:05.157Z",
-      "ms": 233,
+      "ms": 239,
       "monitoringSince": "2026-10-11T15:22:32.958Z"
     }
   }
