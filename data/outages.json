@@ -474,5 +474,12 @@
     "start": "2026-12-17T15:16:08.871Z",
     "end": "2026-12-17T15:25:57.720Z",
     "why": "slow to answer"
+  },
+  {
+    "component": "workspace",
+    "kind": "slow",
+    "start": "2026-12-21T13:00:09.633Z",
+    "end": null,
+    "why": "slow to answer"
   }
 ]
