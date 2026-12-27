@@ -1,24 +1,24 @@
 {
   "monitoringSince": "2026-10-08T16:06:17.911Z",
-  "checkedAt": "2026-12-27T11:24:54.152Z",
-  "writtenAt": "2026-12-27T11:24:54.152Z",
+  "checkedAt": "2026-12-27T12:30:09.453Z",
+  "writtenAt": "2026-12-27T12:30:09.453Z",
   "components": {
     "workspace": {
       "status": "up",
       "since": "2026-12-21T13:13:25.665Z",
-      "ms": 248,
+      "ms": 249,
       "monitoringSince": "2026-10-08T16:06:17.911Z"
     },
     "sites": {
       "status": "up",
       "since": "2026-12-16T06:40:43.246Z",
-      "ms": 260,
+      "ms": 265,
       "monitoringSince": "2026-10-08T16:06:17.911Z"
     },
     "account": {
       "status": "up",
       "since": "2026-11-17T21:11:43.114Z",
-      "ms": 1298,
+      "ms": 1328,
       "monitoringSince": "2026-10-08T16:06:17.911Z"
     },
     "widget": {
@@ -30,13 +30,13 @@
     "mcp": {
       "status": "up",
       "since": "2026-12-17T15:25:57.720Z",
-      "ms": 180,
+      "ms": 197,
       "monitoringSince": "2026-10-11T15:22:32.958Z"
     },
     "marketing": {
       "status": "up",
       "since": "2026-11-17T19:55:05.157Z",
-      "ms": 235,
+      "ms": 211,
       "monitoringSince": "2026-10-11T15:22:32.958Z"
     }
   }
